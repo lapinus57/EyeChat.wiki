@@ -10,7 +10,7 @@ Les raccourcis clavier avec la touche Ctrl définissent automatiquement l'étage
 - **Ctrl + F10 :** Ajouter un patient pour l'étage RDC avec l'examen SK.
 - **Ctrl + F11 :** Ajouter un patient pour l'étage RDC avec l'examen AT.
 
-## Raccourcis claviers avec <img src="https://github.com/lapinus57/EyeChat/blob/master/wiki/computer_key_Shift.png" width="40" height="40" />
+## Raccourcis claviers avec <img src="https://github.com/lapinus57/EyeChat/blob/master/wiki/computer_key_Shift.png" width="80" height="40" />
 
 Les raccourcis clavier avec la touche Shift définissent automatiquement l'étage sur 1er.
 
