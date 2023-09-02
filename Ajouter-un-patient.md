@@ -27,4 +27,5 @@ Il est important de garder à l'esprit que ces raccourcis claviers ont pour obje
 ## Raccourcis claviers avec code message ou CodeMSG
 
 Le système demeure similaire à celui de la boîte de dialogue "Dialogue". Il vous suffit de saisir le codeMSG de l'examen suivi du nom et du prénom du patient. Par exemple, pour un patient nommé DUPOND Jean lors de l'examen FO, tapez "FO= Mr DUPOND Jean".
+La liste des codesMSG est accessible dans la section "Paramètres" sous l'onglet "Liste d'examens".
 
